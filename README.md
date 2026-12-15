@@ -95,7 +95,7 @@ This is a static front-end web project, so no backend setup or database installa
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/Petshop-website.git
+   git clone https://github.com/Saad-Jebbour/Petshop-website.git
    cd Petshop-website
    ```
 
